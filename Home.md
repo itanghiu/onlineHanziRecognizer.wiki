@@ -9,11 +9,11 @@
  The results are a list of most probable candidate character.
  Two interfaces are provided , a Swing UI and a web UI.
  
-####Screenshots swing UI
+#### Screenshots swing UI
 ![](https://github.com/itanghiu/onlineHanziRecognizer/blob/master/doc/HanziRecogSwingUI.PNG)
 
-####Screenshots Web UI
-https://github.com/itanghiu/onlineHanziRecognizer/blob/master/doc/OnlineHanziRecogWebUI.PNG
+#### Screenshots Web UI
+![](https://github.com/itanghiu/onlineHanziRecognizer/blob/master/doc/OnlineHanziRecogWebUI.PNG)
 
 #### Launching the Swing UI interface :
 
